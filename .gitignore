@@ -1,0 +1,12 @@
+# 编译产物（colcon build 生成）
+build/
+install/
+log/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器临时文件
+*.swp
+*~
