@@ -5,6 +5,20 @@
 
 ---
 
+## ⭐ 我的踩坑经验（人话版，先看这里）
+
+1. 写好的节点代码，一定要保存（Ctrl+S）
+
+2. Gazebo 黑屏（渲染打不开）——直接把下面这段提示词丢给 AI，让它排查解决：
+
+   > 我的 ROS2 Gazebo 仿真黑屏了：窗口能打开但 3D 视口不渲染、机器人不出现、终端 create 节点一直刷 "Requesting list of world names"。环境是 Ubuntu 24.04 + ROS2 Jazzy + Gazebo Harmonic。请帮我排查是不是 gz-transport 的进程间发现（discovery）在 WiFi/多网卡/IPv6 下失败了，并给出解决办法（提示：可以试 `export GZ_IP=127.0.0.1` 强制走回环地址）。
+
+3. slam建图时，千万不要撞墙，可以打开RViz实时查看已构建的地图
+
+4. 发送移动指令时，发现车不动，要先把输入法改成英文，再点击一下那个终端窗口，然后发送指令
+
+---
+
 ## 一、编译阶段（colcon build）
 
 ### 1. `turtlebot3_gazebo` 找不到 gz-sim8 / gazebo 相关 CMake 包
@@ -125,17 +139,3 @@ export GZ_IP=127.0.0.1
 ```
 
 > 改完 `.bashrc` 后**新开终端**才生效，旧窗口不会重载。
-
----
-
-## 六、我的踩坑经验（人话版）
-
-1. 写好的节点代码，一定要保存（Ctrl+S）
-
-2. Gazebo 黑屏（渲染打不开）——直接把下面这段提示词丢给 AI，让它排查解决：
-
-   > 我的 ROS2 Gazebo 仿真黑屏了：窗口能打开但 3D 视口不渲染、机器人不出现、终端 create 节点一直刷 "Requesting list of world names"。环境是 Ubuntu 24.04 + ROS2 Jazzy + Gazebo Harmonic。请帮我排查是不是 gz-transport 的进程间发现（discovery）在 WiFi/多网卡/IPv6 下失败了，并给出解决办法（提示：可以试 `export GZ_IP=127.0.0.1` 强制走回环地址）。
-
-3. slam建图时，千万不要撞墙，可以打开RViz实时查看已构建的地图
-
-4. 发送移动指令时，发现车不动，要先把输入法改成英文，再点击一下那个终端窗口，然后发送指令
